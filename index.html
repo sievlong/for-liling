@@ -4,25 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta name="theme-color" content="#09040c">
+    <meta name="theme-color" content="#0a040e">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>For Liling ♡</title>
 
-    <!-- Elegant romantic fonts with graceful system fallbacks -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --bg-deep: #09040c;
+            --bg-deep: #0a040e;
             --accent: #ff7eb6;
             --accent-strong: #ff599e;
-            --accent-soft: rgba(255, 126, 182, 0.35);
-            --gold: #ffe0a8;
-            --glass: rgba(20, 11, 24, 0.68);
-            --glass-border: rgba(255, 224, 239, 0.24);
+            --gold: #ffe2ae;
+            --glass: rgba(22, 12, 26, 0.7);
+            --glass-border: rgba(255, 224, 240, 0.24);
             --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
             --sans: 'Quicksand', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             --safe-top: env(safe-area-inset-top, 0px);
@@ -72,7 +70,7 @@
             cursor: grabbing;
         }
 
-        /* Floating whispers & heart burst overlay */
+        /* Floating whispers & heart bursts */
         #fx-layer {
             position: fixed;
             inset: 0;
@@ -86,12 +84,12 @@
             transform: translate(-50%, -50%);
             font-family: var(--serif);
             font-style: italic;
-            font-size: 20px;
-            letter-spacing: 0.6px;
-            color: #fff0f7;
-            text-shadow: 0 0 16px rgba(255, 110, 175, 0.9), 0 2px 6px rgba(0, 0, 0, 0.85);
+            font-size: 21px;
+            letter-spacing: 0.5px;
+            color: #fff1f8;
+            text-shadow: 0 0 16px rgba(255, 110, 175, 0.92), 0 2px 6px rgba(0, 0, 0, 0.85);
             white-space: nowrap;
-            animation: whisperFloat 2.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            animation: whisperFloat 2.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
         }
 
         @keyframes whisperFloat {
@@ -113,8 +111,8 @@
             position: absolute;
             font-size: 20px;
             color: #ff8dc0;
-            text-shadow: 0 0 12px rgba(255, 100, 165, 0.8);
-            animation: heartRise 1.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            text-shadow: 0 0 12px rgba(255, 100, 165, 0.85);
+            animation: heartRise 1.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
         }
 
         @keyframes heartRise {
@@ -128,7 +126,7 @@
             }
             100% {
                 opacity: 0;
-                transform: translate(var(--dx, 0px), -170px) scale(0.85);
+                transform: translate(var(--dx, 0px), -175px) scale(0.85);
             }
         }
 
@@ -137,7 +135,7 @@
             width: 18px;
             height: 18px;
             border-radius: 50%;
-            border: 1.5px solid rgba(255, 185, 220, 0.85);
+            border: 1.5px solid rgba(255, 190, 224, 0.88);
             box-shadow: 0 0 14px rgba(255, 115, 175, 0.65);
             transform: translate(-50%, -50%) scale(0.4);
             animation: ringExpand 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -161,9 +159,9 @@
             position: fixed;
             inset: 0;
             background:
-                radial-gradient(circle at 50% 35%, rgba(88, 28, 58, 0.55), transparent 62%),
-                radial-gradient(circle at 20% 80%, rgba(55, 22, 52, 0.45), transparent 55%),
-                #09040c;
+                radial-gradient(circle at 50% 34%, rgba(96, 30, 62, 0.58), transparent 62%),
+                radial-gradient(circle at 20% 80%, rgba(58, 22, 54, 0.45), transparent 55%),
+                #0a040e;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -182,12 +180,12 @@
 
         .intro-photo-ring {
             position: relative;
-            width: 132px;
-            height: 132px;
+            width: 136px;
+            height: 136px;
             border-radius: 50%;
             padding: 4px;
             background: linear-gradient(135deg, #ffb8d9, #ffe2b3, #ff6da8);
-            box-shadow: 0 0 36px rgba(255, 115, 175, 0.45), 0 12px 32px rgba(0, 0, 0, 0.6);
+            box-shadow: 0 0 38px rgba(255, 115, 175, 0.48), 0 14px 34px rgba(0, 0, 0, 0.6);
             margin-bottom: 24px;
             animation: floatGentle 3.8s ease-in-out infinite;
         }
@@ -204,18 +202,18 @@
 
         .intro-eyebrow {
             font-size: 11px;
-            font-weight: 600;
+            font-weight: 700;
             letter-spacing: 3px;
             text-transform: uppercase;
             color: var(--gold);
-            opacity: 0.9;
+            opacity: 0.92;
             margin-bottom: 8px;
         }
 
         .intro-line {
             font-family: var(--serif);
             font-style: italic;
-            font-size: 34px;
+            font-size: 35px;
             font-weight: 500;
             line-height: 1.15;
             color: #fff6fa;
@@ -225,13 +223,13 @@
 
         .intro-sub {
             font-size: 14px;
-            color: rgba(255, 226, 240, 0.8);
+            color: rgba(255, 226, 240, 0.82);
             margin: 0 0 32px 0;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.4px;
         }
 
         #openBtn {
-            background: linear-gradient(135deg, #ff6aa8, #ff8ec0);
+            background: linear-gradient(135deg, #ff6aa8, #ff90c2);
             color: #fff;
             border: none;
             border-radius: 999px;
@@ -240,10 +238,10 @@
             font-family: var(--sans);
             font-size: 15px;
             font-weight: 700;
-            letter-spacing: 1px;
+            letter-spacing: 0.8px;
             box-shadow: 0 8px 28px rgba(255, 95, 160, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.25) inset;
             cursor: pointer;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            transition: transform 0.2s ease;
             animation: btnGlow 2.4s ease-in-out infinite;
         }
 
@@ -254,7 +252,7 @@
         .intro-note {
             margin-top: 16px;
             font-size: 12px;
-            color: rgba(255, 224, 239, 0.55);
+            color: rgba(255, 224, 239, 0.58);
         }
 
         @keyframes floatGentle {
@@ -268,7 +266,7 @@
         }
 
         /* =========================
-           TOP BAR (SIMPLE & CLEAN)
+           TOP BAR
            ========================= */
         .top-bar {
             position: fixed;
@@ -298,7 +296,7 @@
         .brand-title {
             font-family: var(--serif);
             font-style: italic;
-            font-size: 25px;
+            font-size: 26px;
             font-weight: 600;
             line-height: 1.05;
             color: #fff5fa;
@@ -307,9 +305,8 @@
 
         .brand-sub {
             font-size: 11.5px;
-            color: rgba(255, 228, 240, 0.72);
+            color: rgba(255, 228, 240, 0.74);
             letter-spacing: 0.4px;
-            transition: opacity 0.5s ease;
         }
 
         #musicBtn {
@@ -328,7 +325,7 @@
             box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
             cursor: pointer;
             white-space: nowrap;
-            transition: transform 0.15s ease, background 0.2s ease;
+            transition: transform 0.15s ease;
         }
 
         #musicBtn:active {
@@ -362,9 +359,9 @@
 
         .gentle-tip {
             font-size: 11.5px;
-            color: rgba(255, 232, 244, 0.72);
-            background: rgba(14, 8, 18, 0.52);
-            border: 1px solid rgba(255, 225, 240, 0.14);
+            color: rgba(255, 232, 244, 0.76);
+            background: rgba(16, 9, 20, 0.56);
+            border: 1px solid rgba(255, 225, 240, 0.16);
             padding: 5px 13px;
             border-radius: 999px;
             backdrop-filter: blur(8px);
@@ -375,9 +372,9 @@
         .dock {
             pointer-events: auto;
             width: 100%;
-            max-width: 400px;
+            max-width: 404px;
             display: grid;
-            grid-template-columns: 1fr 1.15fr 1.15fr;
+            grid-template-columns: 1fr 1.18fr 1.15fr;
             gap: 8px;
             padding: 7px;
             border-radius: 22px;
@@ -391,7 +388,7 @@
         .dock-btn {
             appearance: none;
             border: 1px solid rgba(255, 255, 255, 0.08);
-            background: rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.06);
             color: #fff6fa;
             font-family: var(--sans);
             font-size: 13px;
@@ -412,15 +409,15 @@
         }
 
         .dock-btn.primary {
-            background: linear-gradient(135deg, rgba(255, 106, 168, 0.85), rgba(255, 142, 192, 0.85));
-            border-color: rgba(255, 225, 240, 0.45);
-            box-shadow: 0 4px 18px rgba(255, 100, 165, 0.35);
+            background: linear-gradient(135deg, rgba(255, 106, 168, 0.88), rgba(255, 144, 194, 0.88));
+            border-color: rgba(255, 230, 244, 0.45);
+            box-shadow: 0 4px 18px rgba(255, 100, 165, 0.38);
         }
 
         .dock-btn.active {
-            background: rgba(255, 120, 180, 0.28);
-            border-color: rgba(255, 180, 215, 0.6);
-            box-shadow: 0 0 16px rgba(255, 115, 175, 0.3);
+            background: rgba(255, 120, 180, 0.3);
+            border-color: rgba(255, 185, 218, 0.62);
+            box-shadow: 0 0 16px rgba(255, 115, 175, 0.32);
         }
 
         .dock-btn .icon {
@@ -429,19 +426,19 @@
         }
 
         /* =========================
-           POLAROID PHOTO ALBUM MODAL
+           POLAROID MEMORY ALBUM
            ========================= */
         .modal-overlay {
             position: fixed;
             inset: 0;
-            background: rgba(8, 3, 12, 0.84);
+            background: rgba(8, 3, 12, 0.85);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            padding: calc(16px + var(--safe-top)) 16px calc(18px + var(--safe-bottom));
+            padding: calc(14px + var(--safe-top)) 16px calc(16px + var(--safe-bottom));
             z-index: 40;
             opacity: 0;
             pointer-events: none;
@@ -455,11 +452,11 @@
 
         .album-shell {
             width: 100%;
-            max-width: 390px;
+            max-width: 392px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 14px;
+            gap: 13px;
             transform: translateY(16px) scale(0.96);
             transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
         }
@@ -484,7 +481,7 @@
         }
 
         .pill-close {
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.11);
             border: 1px solid rgba(255, 255, 255, 0.24);
             color: #fff;
             border-radius: 999px;
@@ -502,10 +499,10 @@
 
         .polaroid {
             width: 100%;
-            background: linear-gradient(180deg, #fffdf9, #f8f1ee);
+            background: linear-gradient(180deg, #fffdf9, #f7efec);
             border-radius: 16px;
-            padding: 12px 12px 18px;
-            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 36px rgba(255, 130, 185, 0.22);
+            padding: 12px 12px 16px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 36px rgba(255, 130, 185, 0.24);
             color: #36222d;
             touch-action: pan-y;
         }
@@ -517,25 +514,63 @@
             max-height: 52dvh;
             border-radius: 10px;
             overflow: hidden;
-            background: #1b1118;
+            background: #1a1017;
         }
 
-        .polaroid-frame img {
+        .polaroid-frame img,
+        .polaroid-frame video {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
-            transition: opacity 0.28s ease, transform 0.38s ease;
+            transition: opacity 0.28s ease, transform 0.35s ease;
         }
 
-        .polaroid-frame img.contain {
+        .polaroid-frame img.contain,
+        .polaroid-frame video.contain {
             object-fit: contain;
             background: #f5efe8;
         }
 
-        .polaroid-frame img.fading {
+        .polaroid-frame .hidden-media {
+            display: none;
+        }
+
+        .polaroid-frame .fading {
             opacity: 0;
-            transform: scale(0.98);
+            transform: scale(0.985);
+        }
+
+        .live-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(18, 10, 22, 0.72);
+            border: 1px solid rgba(255, 224, 168, 0.55);
+            color: #ffe8b8;
+            font-size: 10.5px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            display: none;
+            align-items: center;
+            gap: 5px;
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+
+        .live-badge.show {
+            display: inline-flex;
+        }
+
+        .live-badge::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #ff6aa8;
+            box-shadow: 0 0 8px #ff6aa8;
         }
 
         .polaroid-meta {
@@ -543,7 +578,7 @@
             justify-content: space-between;
             align-items: center;
             gap: 10px;
-            margin-top: 13px;
+            margin-top: 12px;
             padding: 0 4px;
         }
 
@@ -565,21 +600,23 @@
 
         .album-dots {
             display: flex;
-            gap: 6px;
+            gap: 5px;
             justify-content: center;
             flex-wrap: wrap;
+            max-width: 100%;
         }
 
         .album-dot {
-            width: 7px;
-            height: 7px;
+            width: 6px;
+            height: 6px;
             border-radius: 50%;
             background: rgba(255, 224, 239, 0.28);
+            cursor: pointer;
             transition: width 0.25s ease, background 0.25s ease;
         }
 
         .album-dot.active {
-            width: 20px;
+            width: 18px;
             border-radius: 999px;
             background: var(--accent);
         }
@@ -609,14 +646,14 @@
         }
 
         .album-btn.next {
-            background: linear-gradient(135deg, #ff6aa8, #ff8ec0);
+            background: linear-gradient(135deg, #ff6aa8, #ff90c2);
             border-color: rgba(255, 235, 245, 0.45);
             box-shadow: 0 6px 20px rgba(255, 100, 165, 0.35);
         }
 
         .album-btn.playing {
-            background: rgba(255, 224, 168, 0.2);
-            border-color: rgba(255, 224, 168, 0.6);
+            background: rgba(255, 224, 168, 0.22);
+            border-color: rgba(255, 224, 168, 0.62);
             color: #ffe9be;
         }
 
@@ -625,14 +662,14 @@
            ========================= */
         .letter-card {
             width: 100%;
-            max-width: 375px;
+            max-width: 380px;
             max-height: 86dvh;
             overflow-y: auto;
-            background: linear-gradient(168deg, rgba(34, 16, 30, 0.96), rgba(14, 7, 17, 0.98));
-            border: 1px solid rgba(255, 200, 226, 0.42);
+            background: linear-gradient(168deg, rgba(35, 16, 31, 0.96), rgba(14, 7, 17, 0.98));
+            border: 1px solid rgba(255, 200, 226, 0.44);
             border-radius: 24px;
             padding: 24px 22px 22px;
-            box-shadow: 0 26px 64px rgba(0, 0, 0, 0.8), 0 0 44px rgba(255, 110, 175, 0.26);
+            box-shadow: 0 26px 64px rgba(0, 0, 0, 0.8), 0 0 44px rgba(255, 110, 175, 0.28);
             text-align: center;
             transform: translateY(18px) scale(0.95);
             transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
@@ -675,21 +712,28 @@
         }
 
         .letter-body {
-            font-size: 14.5px;
-            line-height: 1.85;
+            font-size: 14px;
+            line-height: 1.82;
             color: rgba(255, 246, 251, 0.94);
             text-align: left;
-            margin: 0 0 14px 0;
-            white-space: pre-line;
+            margin: 0 0 12px 0;
+        }
+
+        .letter-body p {
+            margin: 0 0 12px 0;
+        }
+
+        .letter-body p:last-child {
+            margin-bottom: 0;
         }
 
         .letter-sign {
             font-family: var(--serif);
             font-style: italic;
-            font-size: 20px;
+            font-size: 21px;
             color: #ffb8d9;
             text-align: right;
-            margin: 0 0 20px 0;
+            margin: 4px 0 18px 0;
         }
 
         .letter-actions {
@@ -714,7 +758,7 @@
             font-size: 13.5px;
             font-weight: 700;
             cursor: pointer;
-            transition: transform 0.15s ease, background 0.2s ease;
+            transition: transform 0.15s ease;
         }
 
         .letter-btn:active {
@@ -722,7 +766,7 @@
         }
 
         .letter-btn.hug {
-            background: linear-gradient(135deg, #ff6aa8, #ff8ec0);
+            background: linear-gradient(135deg, #ff6aa8, #ff90c2);
             border-color: rgba(255, 235, 245, 0.45);
             box-shadow: 0 6px 22px rgba(255, 100, 165, 0.4);
         }
@@ -770,7 +814,7 @@
     <header class="top-bar" id="topBar">
         <div class="brand-wrap">
             <div class="brand-title">For Liling ♡</div>
-            <div class="brand-sub" id="brandSub">A bouquet that never fades</div>
+            <div class="brand-sub">A bouquet that never fades</div>
         </div>
         <button id="musicBtn" type="button">♪ Pause</button>
     </header>
@@ -787,7 +831,7 @@
                 <span class="icon">✿</span><span id="bloomLabel">Bloom</span>
             </button>
             <button type="button" class="dock-btn" id="btnPhotos">
-                <span class="icon">📸</span><span>Our Photos</span>
+                <span class="icon">📸</span><span>Our Memories</span>
             </button>
             <button type="button" class="dock-btn primary" id="btnLetter">
                 <span class="icon">💌</span><span>My Letter</span>
@@ -795,8 +839,8 @@
         </nav>
     </div>
 
-    <!-- Polaroid Photo Album Modal -->
-    <div class="modal-overlay" id="albumModal" role="dialog" aria-modal="true" aria-label="Our Photos">
+    <!-- Polaroid Photo & Live Clip Album Modal -->
+    <div class="modal-overlay" id="albumModal" role="dialog" aria-modal="true" aria-label="Our Memories">
         <div class="album-shell">
             <div class="album-header">
                 <h2 class="album-title">Our Memories ♡</h2>
@@ -806,10 +850,12 @@
             <div class="polaroid" id="polaroidCard">
                 <div class="polaroid-frame">
                     <img id="albumImg" src="photos/01.jpg" alt="Our memory together">
+                    <video id="albumVideo" class="hidden-media" autoplay loop muted playsinline webkit-playsinline></video>
+                    <div class="live-badge" id="liveBadge">LIVE</div>
                 </div>
                 <div class="polaroid-meta">
                     <div class="polaroid-caption" id="albumCaption">Bokor Mountain, with you ♡</div>
-                    <div class="polaroid-count" id="albumCount">1 / 10</div>
+                    <div class="polaroid-count" id="albumCount">1 / 16</div>
                 </div>
             </div>
 
@@ -829,15 +875,16 @@
             <img class="letter-photo" src="photos/01.jpg" alt="Us together">
             <div class="letter-eyebrow">✦ four years later ✦</div>
             <h2 class="letter-title" id="letterTitle">Happy Christmas Day, Oun</h2>
-            <p class="letter-body">Happy Christmas Day oun, I'm sorry that I'm not in Phnom Penh with you right now. But I
-                hope this message is meaningful for you and also thank you for coming back and changing—I can see it now
-                after I went out and met with you. I just want to say I will always be your biggest supporter and will
-                be there for you anytime. Hope we can keep this love forever.</p>
+            <div class="letter-body">
+                <p>Happy Christmas Day oun, I'm sorry that I'm not in Phnom Penh with you right now. But I hope this message is meaningful for you, and thank you for coming back and changing—I can see it now after I went out and met with you.</p>
+                <p>Even though our memories together so far might be short, every single moment really means a lot to me, and I truly enjoy going out and spending time with you.</p>
+                <p>I just want to say I will always be your biggest supporter and will be there for you anytime. Hope we can keep this love forever.</p>
+            </div>
             <div class="letter-sign">— Always yours ♡</div>
             <div class="letter-actions">
                 <button type="button" class="letter-btn hug" id="sendHugBtn">Send a Hug ♡</button>
                 <div class="letter-row">
-                    <button type="button" class="letter-btn" id="jumpPhotosBtn">📸 Our Photos</button>
+                    <button type="button" class="letter-btn" id="jumpPhotosBtn">📸 Our Memories</button>
                     <button type="button" class="letter-btn" id="closeLetter">✿ Flowers</button>
                 </div>
             </div>
@@ -916,6 +963,8 @@
             const closeAlbum = document.getElementById('closeAlbum');
             const polaroidCard = document.getElementById('polaroidCard');
             const albumImg = document.getElementById('albumImg');
+            const albumVideo = document.getElementById('albumVideo');
+            const liveBadge = document.getElementById('liveBadge');
             const albumCaption = document.getElementById('albumCaption');
             const albumCount = document.getElementById('albumCount');
             const albumDots = document.getElementById('albumDots');
@@ -942,7 +991,7 @@
                 el.style.left = Math.max(92, Math.min(window.innerWidth - 92, x)) + 'px';
                 el.style.top = Math.max(88, Math.min(window.innerHeight - 150, y)) + 'px';
                 fxLayer.appendChild(el);
-                setTimeout(() => el.remove(), 2350);
+                setTimeout(() => el.remove(), 2400);
             }
 
             function spawnTapRing(x, y) {
@@ -954,7 +1003,7 @@
                 setTimeout(() => el.remove(), 760);
             }
 
-            function spawnHeartShower(count = 16) {
+            function spawnHeartShower(count = 18) {
                 const icons = ['♡', '♥', '✿', '✨'];
                 for (let i = 0; i < count; i++) {
                     setTimeout(() => {
@@ -962,65 +1011,94 @@
                         el.className = 'floating-heart';
                         el.textContent = icons[Math.floor(Math.random() * icons.length)];
                         el.style.left = (15 + Math.random() * 70) + '%';
-                        el.style.top = (55 + Math.random() * 28) + '%';
+                        el.style.top = (54 + Math.random() * 28) + '%';
                         el.style.fontSize = (16 + Math.random() * 14) + 'px';
                         el.style.setProperty('--dx', ((Math.random() - 0.5) * 90) + 'px');
                         fxLayer.appendChild(el);
-                        setTimeout(() => el.remove(), 1950);
+                        setTimeout(() => el.remove(), 2000);
                     }, i * 55);
                 }
             }
 
             // =========================
-            // COUPLE PHOTO ALBUM (10 MEMORIES)
+            // ALL 16 MEMORIES (14 PHOTOS + 2 LIVE CLIPS)
             // =========================
-            const photos = [
-                { src: 'photos/01.jpg', caption: 'Bokor Mountain, with you ♡' },
-                { src: 'photos/02.jpg', caption: 'Our Kampot souvenir ✨', contain: true },
-                { src: 'photos/03.jpg', caption: 'Turn on the slomo ♡' },
-                { src: 'photos/04.jpg', caption: 'Above the clouds together' },
-                { src: 'photos/05.jpg', caption: 'Christmas lights & my favorite person ❄' },
-                { src: 'photos/06.jpg', caption: 'Best morning view with you' },
-                { src: 'photos/07.jpg', caption: 'Safe on my shoulder ♡' },
-                { src: 'photos/08.jpg', caption: 'My favorite smile ✿' },
-                { src: 'photos/09.jpg', caption: 'Always side by side' },
-                { src: 'photos/10.jpg', caption: 'Walking into forever with you ♡' }
+            const memories = [
+                { type: 'image', src: 'photos/01.jpg', caption: 'Bokor Mountain, with you ♡' },
+                { type: 'video', src: 'photos/clip1.mp4', caption: 'Our living Kampot newspaper ✨', contain: true },
+                { type: 'image', src: 'photos/02.jpg', caption: 'Our Kampot souvenir ♡', contain: true },
+                { type: 'video', src: 'photos/clip2.mp4', caption: 'My favorite little moment ✿' },
+                { type: 'image', src: 'photos/03.jpg', caption: 'Turn on the slomo ♡' },
+                { type: 'image', src: 'photos/04.jpg', caption: 'Above the clouds together' },
+                { type: 'image', src: 'photos/13.jpg', caption: 'Mirror selfie & sunflowers 🌻' },
+                { type: 'image', src: 'photos/05.jpg', caption: 'Christmas lights & my favorite person ❄' },
+                { type: 'image', src: 'photos/08.jpg', caption: 'Sweetest night out ♡' },
+                { type: 'image', src: 'photos/06.jpg', caption: 'Best morning view with you' },
+                { type: 'image', src: 'photos/11.jpg', caption: 'Golden morning sunlight ✨' },
+                { type: 'image', src: 'photos/12.jpg', caption: 'Always making me laugh ♡' },
+                { type: 'image', src: 'photos/07.jpg', caption: 'Safe on my shoulder ♡' },
+                { type: 'image', src: 'photos/14.jpg', caption: 'Our chaotic favorite night ✨' },
+                { type: 'image', src: 'photos/09.jpg', caption: 'Always side by side' },
+                { type: 'image', src: 'photos/10.jpg', caption: 'Walking into forever with you ♡' }
             ];
 
-            // Preload photos softly in background after open
             function preloadPhotos() {
-                photos.forEach((p) => {
-                    const im = new Image();
-                    im.src = p.src;
+                memories.forEach((m) => {
+                    if (m.type === 'image') {
+                        const im = new Image();
+                        im.src = m.src;
+                    }
                 });
             }
 
             let photoIdx = 0;
             let autoPlayTimer = null;
 
-            // Build progress dots
-            photos.forEach((_, i) => {
+            memories.forEach((_, i) => {
                 const d = document.createElement('div');
                 d.className = 'album-dot' + (i === 0 ? ' active' : '');
+                d.addEventListener('click', () => {
+                    stopAutoPlay();
+                    showMemory(i);
+                });
                 albumDots.appendChild(d);
             });
 
-            function showPhoto(index) {
-                photoIdx = (index + photos.length) % photos.length;
-                const item = photos[photoIdx];
+            function showMemory(index) {
+                photoIdx = (index + memories.length) % memories.length;
+                const item = memories[photoIdx];
+
                 albumImg.classList.add('fading');
+                albumVideo.classList.add('fading');
+
                 setTimeout(() => {
-                    albumImg.src = item.src;
-                    albumImg.classList.toggle('contain', Boolean(item.contain));
+                    if (item.type === 'video') {
+                        albumImg.classList.add('hidden-media');
+                        albumVideo.classList.remove('hidden-media');
+                        albumVideo.classList.toggle('contain', Boolean(item.contain));
+                        albumVideo.src = item.src;
+                        albumVideo.currentTime = 0;
+                        albumVideo.play().catch(() => {});
+                        liveBadge.classList.add('show');
+                        requestAnimationFrame(() => albumVideo.classList.remove('fading'));
+                    } else {
+                        albumVideo.pause();
+                        albumVideo.classList.add('hidden-media');
+                        albumImg.classList.remove('hidden-media');
+                        albumImg.classList.toggle('contain', Boolean(item.contain));
+                        albumImg.src = item.src;
+                        liveBadge.classList.remove('show');
+                        albumImg.onload = () => albumImg.classList.remove('fading');
+                        setTimeout(() => albumImg.classList.remove('fading'), 120);
+                    }
+
                     albumCaption.textContent = item.caption;
-                    albumCount.textContent = `${photoIdx + 1} / ${photos.length}`;
+                    albumCount.textContent = `${photoIdx + 1} / ${memories.length}`;
                     const dots = albumDots.children;
                     for (let i = 0; i < dots.length; i++) {
                         dots[i].classList.toggle('active', i === photoIdx);
                     }
-                    albumImg.onload = () => albumImg.classList.remove('fading');
-                    setTimeout(() => albumImg.classList.remove('fading'), 120);
-                }, 150);
+                }, 140);
             }
 
             function stopAutoPlay() {
@@ -1039,23 +1117,22 @@
                 } else {
                     autoPlayBtn.classList.add('playing');
                     autoPlayBtn.textContent = '⏸ Pause';
-                    autoPlayTimer = setInterval(() => showPhoto(photoIdx + 1), 3600);
+                    autoPlayTimer = setInterval(() => showMemory(photoIdx + 1), 3800);
                 }
             }
 
             prevPhoto.addEventListener('click', () => {
                 vibrate(8);
                 stopAutoPlay();
-                showPhoto(photoIdx - 1);
+                showMemory(photoIdx - 1);
             });
             nextPhoto.addEventListener('click', () => {
                 vibrate(8);
                 stopAutoPlay();
-                showPhoto(photoIdx + 1);
+                showMemory(photoIdx + 1);
             });
             autoPlayBtn.addEventListener('click', toggleAutoPlay);
 
-            // Easy swipe left/right on Polaroid card
             let swipeStartX = 0;
             polaroidCard.addEventListener('touchstart', (e) => {
                 if (e.touches.length === 1) swipeStartX = e.touches[0].clientX;
@@ -1065,7 +1142,7 @@
                 const diff = endX - swipeStartX;
                 if (Math.abs(diff) > 42) {
                     stopAutoPlay();
-                    showPhoto(diff < 0 ? photoIdx + 1 : photoIdx - 1);
+                    showMemory(diff < 0 ? photoIdx + 1 : photoIdx - 1);
                 }
             }, { passive: true });
 
@@ -1073,10 +1150,11 @@
                 vibrate(12);
                 letterModal.classList.remove('open');
                 albumModal.classList.add('open');
-                showPhoto(photoIdx);
+                showMemory(photoIdx);
             }
             function closeAlbumFn() {
                 stopAutoPlay();
+                albumVideo.pause();
                 albumModal.classList.remove('open');
             }
 
@@ -1086,7 +1164,6 @@
                 if (e.target === albumModal) closeAlbumFn();
             });
 
-            // Letter Modal Controls
             function openLetter() {
                 vibrate(12);
                 closeAlbumFn();
@@ -1105,19 +1182,19 @@
 
             sendHugBtn.addEventListener('click', () => {
                 vibrate([14, 24, 18]);
-                spawnHeartShower(18);
+                spawnHeartShower(20);
                 spawnWhisper(window.innerWidth / 2, window.innerHeight * 0.24, 'Hug sent ♡');
                 sendHugBtn.textContent = 'Hug Sent ♡';
                 setTimeout(() => { sendHugBtn.textContent = 'Send a Hug ♡'; }, 1600);
             });
 
             // =========================
-            // THREE.JS LUXURY 3D TULIP BOUQUET
+            // THREE.JS BOTANICAL 3D TULIP BOUQUET
             // =========================
             const scene = new THREE.Scene();
-            scene.background = new THREE.Color('#09040c');
+            scene.background = new THREE.Color('#0a040e');
 
-            const camera = new THREE.PerspectiveCamera(37, window.innerWidth / window.innerHeight, 0.1, 60);
+            const camera = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 60);
 
             const renderer = new THREE.WebGLRenderer({
                 antialias: true,
@@ -1130,27 +1207,31 @@
             renderer.toneMappingExposure = 1.18;
             canvasWrap.appendChild(renderer.domElement);
 
-            // Warm romantic florist lighting
-            const hemiLight = new THREE.HemisphereLight('#fff2f8', '#331426', 1.28);
+            // Studio Botanical Lighting (soft translucent glow + crisp petal definition)
+            const hemiLight = new THREE.HemisphereLight('#fff5fa', '#361428', 1.32);
             scene.add(hemiLight);
 
-            const keyLight = new THREE.DirectionalLight('#fff8f4', 2.15);
-            keyLight.position.set(3.2, 5.4, 4.6);
+            const keyLight = new THREE.DirectionalLight('#fff8f2', 2.25);
+            keyLight.position.set(3.4, 5.8, 4.8);
             scene.add(keyLight);
 
-            const rimLight = new THREE.DirectionalLight('#ff77b3', 2.0);
-            rimLight.position.set(-4.2, 3.2, -3.5);
+            const rimLight = new THREE.DirectionalLight('#ff7ab8', 2.2);
+            rimLight.position.set(-4.2, 3.6, -3.8);
             scene.add(rimLight);
 
+            const topBackLight = new THREE.DirectionalLight('#ffe4c4', 1.25);
+            topBackLight.position.set(1.2, 5.2, -4.4);
+            scene.add(topBackLight);
+
             const fillLight = new THREE.DirectionalLight('#e3eeff', 0.9);
-            fillLight.position.set(-3.2, 1.5, 4.0);
+            fillLight.position.set(-3.4, 1.4, 4.2);
             scene.add(fillLight);
 
-            const warmGlow = new THREE.PointLight('#ff9ac9', 1.35, 8.0, 1.35);
-            warmGlow.position.set(0, 1.2, 0.9);
+            const warmGlow = new THREE.PointLight('#ff9ecc', 1.45, 8.5, 1.35);
+            warmGlow.position.set(0, 1.25, 1.0);
             scene.add(warmGlow);
 
-            // Soft glowing backdrop halo
+            // Procedural Glow Texture
             function createGlowTexture(c1, c2) {
                 const c = document.createElement('canvas');
                 c.width = 256;
@@ -1168,52 +1249,234 @@
             }
 
             const haloSprite = new THREE.Sprite(new THREE.SpriteMaterial({
-                map: createGlowTexture('rgba(255, 130, 185, 0.36)', 'rgba(255, 100, 165, 0.12)'),
+                map: createGlowTexture('rgba(255, 138, 192, 0.38)', 'rgba(255, 102, 168, 0.12)'),
                 transparent: true,
                 depthWrite: false,
                 blending: THREE.AdditiveBlending
             }));
-            haloSprite.scale.set(7.4, 7.8, 1);
-            haloSprite.position.set(0, 0.55, -2.4);
+            haloSprite.scale.set(7.8, 8.2, 1);
+            haloSprite.position.set(0, 0.55, -2.5);
             scene.add(haloSprite);
 
-            // Sculpted 3D Tulip Petal Geometry
-            function createTulipPetalGeo(width, height, cupDepth, tipCurl, baseHex, midHex, tipHex) {
-                const segU = 18;
-                const segV = 12;
+            // =========================
+            // PROCEDURAL BOTANICAL TEXTURES (PETAL VEINS, LEAVES, LINEN PAPER)
+            // =========================
+            function createBotanicalPetalTextures(cfg) {
+                const size = 512;
+                const colorCanvas = document.createElement('canvas');
+                colorCanvas.width = size;
+                colorCanvas.height = size;
+                const ctx = colorCanvas.getContext('2d');
+
+                const bumpCanvas = document.createElement('canvas');
+                bumpCanvas.width = size;
+                bumpCanvas.height = size;
+                const bctx = bumpCanvas.getContext('2d');
+
+                // Vertical botanical ombré (u=0 is bottom in UV, which is y=size in canvas)
+                const grad = ctx.createLinearGradient(0, size, 0, 0);
+                grad.addColorStop(0.00, cfg.base);
+                grad.addColorStop(0.20, cfg.low);
+                grad.addColorStop(0.58, cfg.mid);
+                grad.addColorStop(0.88, cfg.high);
+                grad.addColorStop(1.00, cfg.tip);
+                ctx.fillStyle = grad;
+                ctx.fillRect(0, 0, size, size);
+
+                // Soft feathered blush flame for variegated / two-tone French tulips
+                if (cfg.flame) {
+                    const flameGrad = ctx.createRadialGradient(size * 0.5, size * 0.28, 20, size * 0.5, size * 0.38, size * 0.48);
+                    flameGrad.addColorStop(0, cfg.flame);
+                    flameGrad.addColorStop(0.65, cfg.flameMid || 'rgba(255, 140, 190, 0.22)');
+                    flameGrad.addColorStop(1, 'rgba(255, 255, 255, 0)');
+                    ctx.fillStyle = flameGrad;
+                    ctx.fillRect(0, 0, size, size);
+                }
+
+                // Soft luminous rim glow on left/right edges
+                const sideGrad = ctx.createLinearGradient(0, 0, size, 0);
+                sideGrad.addColorStop(0.0, 'rgba(255, 255, 255, 0.28)');
+                sideGrad.addColorStop(0.16, 'rgba(255, 255, 255, 0)');
+                sideGrad.addColorStop(0.84, 'rgba(255, 255, 255, 0)');
+                sideGrad.addColorStop(1.0, 'rgba(255, 255, 255, 0.28)');
+                ctx.fillStyle = sideGrad;
+                ctx.fillRect(0, 0, size, size);
+
+                // Neutral gray base for bump map
+                bctx.fillStyle = '#808080';
+                bctx.fillRect(0, 0, size, size);
+
+                // Delicate radiating longitudinal botanical veins
+                const veinCount = 68;
+                for (let i = 0; i < veinCount; i++) {
+                    const t = (i / (veinCount - 1)) * 2 - 1; // -1..1
+                    const xStart = size * 0.5 + t * size * 0.14;
+                    const xCtrl = size * 0.5 + t * size * 0.52;
+                    const xEnd = size * 0.5 + t * size * 0.36;
+
+                    ctx.beginPath();
+                    ctx.moveTo(xStart, size);
+                    ctx.quadraticCurveTo(xCtrl, size * 0.48, xEnd, 0);
+                    ctx.strokeStyle = i % 2 === 0 ? cfg.veinDark : cfg.veinLight;
+                    ctx.lineWidth = i % 5 === 0 ? 2.4 : 1.25;
+                    ctx.stroke();
+
+                    bctx.beginPath();
+                    bctx.moveTo(xStart, size);
+                    bctx.quadraticCurveTo(xCtrl, size * 0.48, xEnd, 0);
+                    bctx.strokeStyle = i % 2 === 0 ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.14)';
+                    bctx.lineWidth = i % 5 === 0 ? 3.2 : 1.6;
+                    bctx.stroke();
+                }
+
+                // Subtle central petal midrib highlight
+                const midrib = ctx.createLinearGradient(size * 0.45, 0, size * 0.55, 0);
+                midrib.addColorStop(0, 'rgba(255,255,255,0)');
+                midrib.addColorStop(0.5, 'rgba(255,255,255,0.2)');
+                midrib.addColorStop(1, 'rgba(255,255,255,0)');
+                ctx.fillStyle = midrib;
+                ctx.fillRect(size * 0.45, 0, size * 0.1, size);
+
+                const map = new THREE.CanvasTexture(colorCanvas);
+                map.colorSpace = THREE.SRGBColorSpace;
+                map.anisotropy = 4;
+
+                const bumpMap = new THREE.CanvasTexture(bumpCanvas);
+                bumpMap.anisotropy = 4;
+
+                return { map, bumpMap };
+            }
+
+            function createLeafTexture() {
+                const c = document.createElement('canvas');
+                c.width = 256;
+                c.height = 512;
+                const g = c.getContext('2d');
+                const grad = g.createLinearGradient(0, 512, 0, 0);
+                grad.addColorStop(0, '#124a2a');
+                grad.addColorStop(0.45, '#1f7b47');
+                grad.addColorStop(0.85, '#3b9f63');
+                grad.addColorStop(1, '#64be85');
+                g.fillStyle = grad;
+                g.fillRect(0, 0, 256, 512);
+
+                for (let i = 0; i < 36; i++) {
+                    const x = (i / 35) * 256;
+                    g.strokeStyle = i % 2 === 0 ? 'rgba(255,255,255,0.08)' : 'rgba(0,30,10,0.12)';
+                    g.lineWidth = 1.5;
+                    g.beginPath();
+                    g.moveTo(x, 512);
+                    g.lineTo(x, 0);
+                    g.stroke();
+                }
+                const tex = new THREE.CanvasTexture(c);
+                tex.colorSpace = THREE.SRGBColorSpace;
+                return tex;
+            }
+
+            function createFloristPaperTexture() {
+                const c = document.createElement('canvas');
+                c.width = 512;
+                c.height = 512;
+                const g = c.getContext('2d');
+
+                const grad = g.createLinearGradient(0, 512, 0, 0);
+                grad.addColorStop(0.0, '#e3cfd9');
+                grad.addColorStop(0.45, '#f9eef3');
+                grad.addColorStop(0.92, '#fff9fc');
+                grad.addColorStop(1.0, '#fff4f8');
+                g.fillStyle = grad;
+                g.fillRect(0, 0, 512, 512);
+
+                // Subtle fine linen weave
+                g.strokeStyle = 'rgba(180, 145, 165, 0.06)';
+                g.lineWidth = 1;
+                for (let i = 0; i < 512; i += 6) {
+                    g.beginPath(); g.moveTo(0, i); g.lineTo(512, i); g.stroke();
+                    g.beginPath(); g.moveTo(i, 0); g.lineTo(i, 512); g.stroke();
+                }
+
+                // Luxury rose-gold metallic trim band near top paper border
+                const trimGrad = g.createLinearGradient(0, 0, 512, 0);
+                trimGrad.addColorStop(0, '#f2c89b');
+                trimGrad.addColorStop(0.5, '#ffe7c4');
+                trimGrad.addColorStop(1, '#e8b688');
+                g.fillStyle = trimGrad;
+                g.fillRect(0, 10, 512, 10);
+
+                const tex = new THREE.CanvasTexture(c);
+                tex.colorSpace = THREE.SRGBColorSpace;
+                return tex;
+            }
+
+            // Four Real Florist Tulip Material Varieties
+            const TULIP_VARIETIES = {
+                velvetRose: createBotanicalPetalTextures({
+                    base: '#fff0d8', low: '#ff8ec0', mid: '#ff5199', high: '#ff88bc', tip: '#ffd6e9',
+                    veinDark: 'rgba(205, 32, 108, 0.22)', veinLight: 'rgba(255, 225, 240, 0.28)'
+                }),
+                frenchBlush: createBotanicalPetalTextures({
+                    base: '#fff4da', low: '#fff7fb', mid: '#fff4f9', high: '#ffb8d8', tip: '#ff7db6',
+                    flame: 'rgba(255, 96, 166, 0.52)', flameMid: 'rgba(255, 148, 198, 0.24)',
+                    veinDark: 'rgba(235, 78, 145, 0.18)', veinLight: 'rgba(255, 255, 255, 0.35)'
+                }),
+                sakuraPink: createBotanicalPetalTextures({
+                    base: '#fff4df', low: '#ffb7d8', mid: '#ff8ec2', high: '#ffc3e0', tip: '#fff0f7',
+                    veinDark: 'rgba(225, 65, 138, 0.18)', veinLight: 'rgba(255, 245, 250, 0.32)'
+                }),
+                pearlWhite: createBotanicalPetalTextures({
+                    base: '#fff2cf', low: '#fffaf3', mid: '#ffffff', high: '#fff8fb', tip: '#ffe8f2',
+                    veinDark: 'rgba(222, 185, 200, 0.16)', veinLight: 'rgba(255, 255, 255, 0.42)'
+                })
+            };
+
+            function makeTulipMaterial(varietyKey) {
+                const tex = TULIP_VARIETIES[varietyKey];
+                return new THREE.MeshPhysicalMaterial({
+                    map: tex.map,
+                    bumpMap: tex.bumpMap,
+                    bumpScale: 0.016,
+                    roughness: 0.32,
+                    metalness: 0.02,
+                    sheen: 0.82,
+                    sheenRoughness: 0.42,
+                    sheenColor: new THREE.Color('#ffd9ec'),
+                    clearcoat: 0.14,
+                    clearcoatRoughness: 0.38,
+                    side: THREE.DoubleSide
+                });
+            }
+
+            // High-resolution Sculpted Dutch Tulip Petal Geometry
+            function createTulipPetalGeo(width, height, cupDepth, tipCurl, isOuter) {
+                const segU = 26;
+                const segV = 18;
                 const positions = [];
-                const colors = [];
                 const uvs = [];
                 const indices = [];
 
-                const cBase = new THREE.Color(baseHex);
-                const cMid = new THREE.Color(midHex);
-                const cTip = new THREE.Color(tipHex);
-                const cEdge = new THREE.Color('#ffffff');
-                const tmp = new THREE.Color();
-
                 for (let iu = 0; iu <= segU; iu++) {
                     const u = iu / segU;
-                    const profile = Math.sin(u * Math.PI) * (0.72 + 0.44 * Math.sin(u * Math.PI * 0.78));
+                    // Graceful narrow base -> full rounded goblet belly -> soft tapered tulip tip
+                    const baseTaper = Math.pow(Math.sin(u * Math.PI), 0.78);
+                    const fullness = 0.64 + 0.52 * Math.sin(u * Math.PI * 0.82);
+                    const profile = baseTaper * fullness;
                     const cupFactor = Math.sin(u * Math.PI);
-                    const bulge = Math.sin(u * Math.PI * 0.86) * cupDepth;
+                    // Deep organic spoon-like cup curve
+                    const bulge = Math.sin(u * Math.PI * 0.85) * cupDepth;
 
                     for (let iv = 0; iv <= segV; iv++) {
-                        const v = (iv / segV) * 2 - 1;
-                        const x = v * (width * 0.52) * profile;
-                        const z = bulge - (v * v) * cupDepth * 0.64 * cupFactor + Math.pow(u, 3.1) * tipCurl;
-                        const y = u * height - Math.pow(Math.abs(v), 2.2) * 0.03 * height * cupFactor;
+                        const v = (iv / segV) * 2 - 1; // -1..1
+                        const x = v * (width * 0.54) * profile;
+                        // Subtle organic flute wave near the upper petal rim so edges feel delicate & hand-grown
+                        const edgeFlute = Math.sin(v * Math.PI * 1.5) * 0.013 * height * Math.pow(u, 2.2);
+                        const rimFlare = isOuter ? Math.pow(u, 3.2) * tipCurl : -Math.pow(u, 2.8) * 0.03 * height;
+                        const z = bulge - (v * v) * cupDepth * 0.68 * cupFactor + rimFlare + edgeFlute;
+                        // Natural rounded arc across the petal top
+                        const y = u * height - Math.pow(Math.abs(v), 2.1) * 0.035 * height * cupFactor;
 
                         positions.push(x, y, z);
                         uvs.push((v + 1) * 0.5, u);
-
-                        if (u < 0.28) {
-                            tmp.lerpColors(cBase, cMid, u / 0.28);
-                        } else {
-                            tmp.lerpColors(cMid, cTip, (u - 0.28) / 0.72);
-                        }
-                        tmp.lerp(cEdge, Math.pow(Math.abs(v), 3) * 0.16 * cupFactor);
-                        colors.push(tmp.r, tmp.g, tmp.b);
                     }
                 }
 
@@ -1229,42 +1492,32 @@
 
                 const geo = new THREE.BufferGeometry();
                 geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-                geo.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
                 geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
                 geo.setIndex(indices);
                 geo.computeVertexNormals();
                 return geo;
             }
 
-            // Sculpted 3D Tulip Leaf Geometry
+            // Sculpted Botanical Tulip Leaf Geometry (with UVs for leaf vein texture)
             function createTulipLeafGeo(length, width, archOut, droop) {
-                const segU = 20;
-                const segV = 8;
+                const segU = 22;
+                const segV = 10;
                 const positions = [];
-                const colors = [];
+                const uvs = [];
                 const indices = [];
-
-                const cRoot = new THREE.Color('#13502d');
-                const cBody = new THREE.Color('#21854c');
-                const cTip = new THREE.Color('#4db374');
-                const tmp = new THREE.Color();
 
                 for (let iu = 0; iu <= segU; iu++) {
                     const u = iu / segU;
-                    const profile = Math.pow(Math.sin(u * Math.PI), 0.72) * (0.45 + 0.65 * Math.sin(u * Math.PI * 0.85));
-                    const fold = Math.sin(u * Math.PI) * 0.075;
+                    const profile = Math.pow(Math.sin(u * Math.PI), 0.72) * (0.42 + 0.68 * Math.sin(u * Math.PI * 0.85));
+                    const fold = Math.sin(u * Math.PI) * 0.085;
 
                     for (let iv = 0; iv <= segV; iv++) {
                         const v = (iv / segV) * 2 - 1;
                         const x = v * width * 0.5 * profile;
-                        const y = u * length - Math.pow(u, 2.7) * droop;
-                        const z = Math.pow(u, 1.85) * archOut - Math.abs(v) * fold;
+                        const y = u * length - Math.pow(u, 2.65) * droop;
+                        const z = Math.pow(u, 1.8) * archOut - Math.abs(v) * fold;
                         positions.push(x, y, z);
-
-                        if (u < 0.5) tmp.lerpColors(cRoot, cBody, u / 0.5);
-                        else tmp.lerpColors(cBody, cTip, (u - 0.5) / 0.5);
-                        if (Math.abs(v) < 0.25) tmp.offsetHSL(0, 0, 0.03);
-                        colors.push(tmp.r, tmp.g, tmp.b);
+                        uvs.push((v + 1) * 0.5, u);
                     }
                 }
 
@@ -1280,29 +1533,70 @@
 
                 const geo = new THREE.BufferGeometry();
                 geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-                geo.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+                geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
                 geo.setIndex(indices);
                 geo.computeVertexNormals();
                 return geo;
             }
 
-            // Velvety physical petal material (silky tulip sheen!)
-            const basePetalMat = new THREE.MeshPhysicalMaterial({
-                vertexColors: true,
-                roughness: 0.34,
-                metalness: 0.02,
-                sheen: 0.72,
-                sheenRoughness: 0.45,
-                sheenColor: new THREE.Color('#ffd4ea'),
-                clearcoat: 0.12,
-                clearcoatRoughness: 0.4,
+            // Flat 3D Silk Ribbon Strip Geometry swept along a 3D curve (looks like REAL satin ribbon!)
+            function createFlatRibbonGeo(curve, segments, width, vNotchEnd = false) {
+                const pts = curve.getSpacedPoints(segments);
+                const positions = [];
+                const uvs = [];
+                const indices = [];
+                const up = new THREE.Vector3(0, 1, 0);
+                const tangent = new THREE.Vector3();
+                const side = new THREE.Vector3();
+
+                for (let i = 0; i <= segments; i++) {
+                    const t = i / segments;
+                    curve.getTangent(t, tangent).normalize();
+                    side.crossVectors(tangent, up);
+                    if (side.lengthSq() < 0.001) side.set(1, 0, 0);
+                    else side.normalize();
+
+                    // Slight pinch near knot (t=0) and stylish V-taper at ribbon tip if requested
+                    let wScale = 0.55 + 0.45 * Math.sin(Math.min(1, t * 2.5) * Math.PI * 0.5);
+                    if (vNotchEnd && t > 0.88) wScale *= 1.0 - (t - 0.88) * 3.0;
+                    const halfW = width * 0.5 * wScale;
+
+                    const p = pts[i];
+                    positions.push(
+                        p.x - side.x * halfW, p.y - side.y * halfW, p.z - side.z * halfW,
+                        p.x + side.x * halfW, p.y + side.y * halfW, p.z + side.z * halfW
+                    );
+                    uvs.push(0, t, 1, t);
+                }
+
+                for (let i = 0; i < segments; i++) {
+                    const a = i * 2;
+                    const b = a + 1;
+                    const c = a + 2;
+                    const d = a + 3;
+                    indices.push(a, c, b, b, c, d);
+                }
+
+                const geo = new THREE.BufferGeometry();
+                geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+                geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
+                geo.setIndex(indices);
+                geo.computeVertexNormals();
+                return geo;
+            }
+
+            // Shared Botanical Materials
+            const stemMat = new THREE.MeshStandardMaterial({ color: '#1f834a', roughness: 0.44, metalness: 0.04 });
+            const leafMat = new THREE.MeshPhysicalMaterial({
+                map: createLeafTexture(),
+                roughness: 0.36,
+                metalness: 0.04,
+                clearcoat: 0.16,
+                clearcoatRoughness: 0.45,
                 side: THREE.DoubleSide
             });
-
-            const stemMat = new THREE.MeshStandardMaterial({ color: '#22874d', roughness: 0.46, metalness: 0.04 });
-            const leafMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.38, metalness: 0.05, side: THREE.DoubleSide });
-            const stamenMat = new THREE.MeshStandardMaterial({ color: '#ffd364', emissive: '#754b00', emissiveIntensity: 0.38, roughness: 0.38 });
-            const pistilMat = new THREE.MeshStandardMaterial({ color: '#ddf2b0', roughness: 0.42 });
+            const stamenMat = new THREE.MeshStandardMaterial({ color: '#ffd566', emissive: '#7a4d00', emissiveIntensity: 0.4, roughness: 0.36 });
+            const pistilMat = new THREE.MeshStandardMaterial({ color: '#dff5b3', roughness: 0.42 });
 
             const bouquetGroup = new THREE.Group();
             scene.add(bouquetGroup);
@@ -1317,52 +1611,55 @@
                 'turn on the slomo ♡',
                 'always your supporter ♡',
                 'so proud of you ✿',
+                'i love going out with you ♡',
+                'every memory means so much ✦',
                 'forever love ♡',
                 'miss you in Phnom Penh ✦',
                 'my favorite bloom ✿'
             ];
 
             function addTulip(cfg, idx) {
-                const { x, y, z, tiltX, tiltZ, scale, palette } = cfg;
-                const waist = new THREE.Vector3(x * 0.14, -0.62, z * 0.14);
+                const { x, y, z, tiltX, tiltZ, scale, variety } = cfg;
+                const waist = new THREE.Vector3(x * 0.14, -0.64, z * 0.14);
                 const headPos = new THREE.Vector3(x, y, z);
-                const mid = new THREE.Vector3(x * 0.52, (waist.y + y) * 0.52, z * 0.52);
+                const mid = new THREE.Vector3(x * 0.54, (waist.y + y) * 0.52, z * 0.54);
 
-                const stemGeo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3([waist, mid, headPos]), 18, 0.032 * scale, 8, false);
+                const stemGeo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3([waist, mid, headPos]), 20, 0.031 * scale, 8, false);
                 bouquetGroup.add(new THREE.Mesh(stemGeo, stemMat));
 
                 const headGroup = new THREE.Group();
                 headGroup.position.copy(headPos);
-                headGroup.rotation.set(tiltX, idx * 1.1, tiltZ);
+                headGroup.rotation.set(tiltX, idx * 1.15, tiltZ);
                 bouquetGroup.add(headGroup);
 
-                const baseCup = new THREE.Mesh(new THREE.SphereGeometry(0.08 * scale, 10, 8), stemMat);
-                baseCup.scale.set(1, 0.7, 1);
-                headGroup.add(baseCup);
+                // Smooth green receptacle cup at flower base
+                const calyx = new THREE.Mesh(new THREE.SphereGeometry(0.088 * scale, 12, 10), stemMat);
+                calyx.scale.set(1.0, 0.72, 1.0);
+                headGroup.add(calyx);
 
-                // Golden stamens & pistil inside the flower
-                const pistil = new THREE.Mesh(new THREE.CylinderGeometry(0.022 * scale, 0.032 * scale, 0.28 * scale, 8), pistilMat);
-                pistil.position.y = 0.15 * scale;
+                // Delicate golden stamens & central pistil inside the blossom
+                const pistil = new THREE.Mesh(new THREE.CylinderGeometry(0.02 * scale, 0.032 * scale, 0.3 * scale, 8), pistilMat);
+                pistil.position.y = 0.16 * scale;
                 headGroup.add(pistil);
 
-                const antherGeo = new THREE.CapsuleGeometry(0.017 * scale, 0.065 * scale, 4, 6);
-                const filGeo = new THREE.CylinderGeometry(0.006 * scale, 0.008 * scale, 0.24 * scale, 5);
+                const antherGeo = new THREE.CapsuleGeometry(0.017 * scale, 0.068 * scale, 4, 6);
+                const filGeo = new THREE.CylinderGeometry(0.006 * scale, 0.008 * scale, 0.25 * scale, 5);
                 for (let s = 0; s < 6; s++) {
                     const st = new THREE.Group();
                     st.rotation.y = (s / 6) * Math.PI * 2;
                     const fil = new THREE.Mesh(filGeo, pistilMat);
-                    fil.position.set(0, 0.13 * scale, 0.045 * scale);
+                    fil.position.set(0, 0.14 * scale, 0.044 * scale);
                     fil.rotation.x = 0.16;
                     const anth = new THREE.Mesh(antherGeo, stamenMat);
-                    anth.position.set(0, 0.26 * scale, 0.072 * scale);
+                    anth.position.set(0, 0.27 * scale, 0.072 * scale);
                     anth.rotation.x = 0.2;
                     st.add(fil, anth);
                     headGroup.add(st);
                 }
 
-                const tMat = basePetalMat.clone();
-                const innerGeo = createTulipPetalGeo(0.42 * scale, 0.72 * scale, 0.19 * scale, -0.02 * scale, palette.base, palette.mid, palette.tip);
-                const outerGeo = createTulipPetalGeo(0.46 * scale, 0.74 * scale, 0.21 * scale, 0.03 * scale, palette.base, palette.outerMid || palette.mid, palette.tip);
+                const tMat = makeTulipMaterial(variety);
+                const innerGeo = createTulipPetalGeo(0.45 * scale, 0.76 * scale, 0.21 * scale, 0.02 * scale, false);
+                const outerGeo = createTulipPetalGeo(0.49 * scale, 0.79 * scale, 0.23 * scale, 0.048 * scale, true);
 
                 const innerPivots = [];
                 const outerPivots = [];
@@ -1372,7 +1669,7 @@
                     const holderIn = new THREE.Group();
                     holderIn.rotation.y = angIn;
                     const pivIn = new THREE.Group();
-                    pivIn.position.set(0, 0.01 * scale, 0.032 * scale);
+                    pivIn.position.set(0, 0.012 * scale, 0.032 * scale);
                     const mIn = new THREE.Mesh(innerGeo, tMat);
                     mIn.userData.tulipIdx = idx;
                     clickableMeshes.push(mIn);
@@ -1384,7 +1681,7 @@
                     const holderOut = new THREE.Group();
                     holderOut.rotation.y = angIn + Math.PI / 3;
                     const pivOut = new THREE.Group();
-                    pivOut.position.set(0, 0, 0.056 * scale);
+                    pivOut.position.set(0, 0.0, 0.058 * scale);
                     const mOut = new THREE.Mesh(outerGeo, tMat);
                     mOut.userData.tulipIdx = idx;
                     clickableMeshes.push(mOut);
@@ -1394,8 +1691,8 @@
                     outerPivots.push(pivOut);
                 }
 
-                const hitMesh = new THREE.Mesh(new THREE.SphereGeometry(0.45 * scale, 8, 8), new THREE.MeshBasicMaterial({ visible: false }));
-                hitMesh.position.y = 0.36 * scale;
+                const hitMesh = new THREE.Mesh(new THREE.SphereGeometry(0.48 * scale, 8, 8), new THREE.MeshBasicMaterial({ visible: false }));
+                hitMesh.position.y = 0.38 * scale;
                 hitMesh.userData.tulipIdx = idx;
                 headGroup.add(hitMesh);
                 clickableMeshes.push(hitMesh);
@@ -1409,61 +1706,59 @@
                     innerPivots,
                     outerPivots,
                     openAmount: 0.06,
-                    targetOpen: 0.42,
+                    targetOpen: 0.44,
                     bounce: 0,
                     bounceVel: 0,
                     glow: 0,
-                    phase: idx * 0.85,
+                    phase: idx * 0.8,
                     whisper: tulipWhispers[idx % tulipWhispers.length]
                 });
             }
 
-            const PALETTES = {
-                rosePink:   { base: '#ffe7f0', mid: '#ff5ea4', outerMid: '#ff7bb5', tip: '#ffc6e0' },
-                softPink:   { base: '#fff2f6', mid: '#ff90c2', outerMid: '#ffa6ce', tip: '#ffe6f2' },
-                creamWhite: { base: '#fff4da', mid: '#fff9fc', outerMid: '#ffffff', tip: '#ffffff' },
-                blushWhite: { base: '#fff0e6', mid: '#fff7fb', outerMid: '#ffe8f2', tip: '#ffd6e8' }
-            };
-
-            // Balanced 360° dome of 9 white & pink tulips (9 = forever love)
+            // Lush 11-Tulip Luxury Florist Bouquet (Velvet Rose, French Blush, Sakura Pink & Pearl White)
             [
-                { x: 0.00,  y: 1.50, z: 0.04,  tiltX: 0.05,  tiltZ: 0.00,  scale: 1.13, palette: PALETTES.rosePink },
-                { x: -0.62, y: 1.24, z: -0.06, tiltX: 0.04,  tiltZ: 0.38,  scale: 1.02, palette: PALETTES.creamWhite },
-                { x: 0.62,  y: 1.22, z: -0.04, tiltX: 0.04,  tiltZ: -0.38, scale: 1.02, palette: PALETTES.softPink },
-                { x: -0.38, y: 1.44, z: -0.46, tiltX: -0.28, tiltZ: 0.22,  scale: 0.96, palette: PALETTES.blushWhite },
-                { x: 0.38,  y: 1.42, z: -0.44, tiltX: -0.28, tiltZ: -0.22, scale: 0.96, palette: PALETTES.rosePink },
-                { x: 0.00,  y: 1.30, z: -0.64, tiltX: -0.42, tiltZ: 0.00,  scale: 0.95, palette: PALETTES.creamWhite },
-                { x: -0.48, y: 1.02, z: 0.42,  tiltX: 0.34,  tiltZ: 0.28,  scale: 0.98, palette: PALETTES.softPink },
-                { x: 0.48,  y: 1.00, z: 0.42,  tiltX: 0.34,  tiltZ: -0.28, scale: 0.98, palette: PALETTES.creamWhite },
-                { x: 0.00,  y: 0.94, z: 0.58,  tiltX: 0.42,  tiltZ: 0.00,  scale: 0.96, palette: PALETTES.blushWhite }
+                // Center hero trio
+                { x: 0.00,  y: 1.56, z: 0.02,  tiltX: 0.04,  tiltZ: 0.00,  scale: 1.15, variety: 'velvetRose' },
+                { x: -0.44, y: 1.44, z: -0.32, tiltX: -0.18, tiltZ: 0.22,  scale: 1.04, variety: 'frenchBlush' },
+                { x: 0.44,  y: 1.42, z: -0.30, tiltX: -0.18, tiltZ: -0.22, scale: 1.04, variety: 'pearlWhite' },
+                // Mid crown
+                { x: -0.68, y: 1.20, z: 0.06,  tiltX: 0.08,  tiltZ: 0.42,  scale: 1.00, variety: 'pearlWhite' },
+                { x: 0.68,  y: 1.18, z: 0.08,  tiltX: 0.08,  tiltZ: -0.42, scale: 1.00, variety: 'sakuraPink' },
+                { x: 0.00,  y: 1.38, z: -0.64, tiltX: -0.38, tiltZ: 0.00,  scale: 0.98, variety: 'sakuraPink' },
+                { x: -0.34, y: 1.24, z: -0.60, tiltX: -0.34, tiltZ: 0.24,  scale: 0.94, variety: 'pearlWhite' },
+                { x: 0.36,  y: 1.22, z: -0.58, tiltX: -0.34, tiltZ: -0.24, scale: 0.94, variety: 'velvetRose' },
+                // Front welcoming trio
+                { x: -0.48, y: 0.98, z: 0.46,  tiltX: 0.34,  tiltZ: 0.28,  scale: 1.00, variety: 'frenchBlush' },
+                { x: 0.48,  y: 0.96, z: 0.46,  tiltX: 0.34,  tiltZ: -0.28, scale: 1.00, variety: 'velvetRose' },
+                { x: 0.00,  y: 0.92, z: 0.62,  tiltX: 0.42,  tiltZ: 0.00,  scale: 0.98, variety: 'pearlWhite' }
             ].forEach((cfg, i) => addTulip(cfg, i));
 
-            // Lush arching tulip leaves
+            // 12 Lush Sculpted Botanical Tulip Leaves
             const leaves = [];
-            for (let i = 0; i < 10; i++) {
-                const ang = (i / 10) * Math.PI * 2 + 0.18;
-                const lGeo = createTulipLeafGeo(1.65 + (i % 3) * 0.22, 0.34 + (i % 2) * 0.06, 0.58 + (i % 3) * 0.14, 0.26 + (i % 2) * 0.1);
+            for (let i = 0; i < 12; i++) {
+                const ang = (i / 12) * Math.PI * 2 + 0.14;
+                const lGeo = createTulipLeafGeo(1.72 + (i % 3) * 0.24, 0.36 + (i % 2) * 0.06, 0.64 + (i % 3) * 0.14, 0.28 + (i % 2) * 0.1);
                 const pivot = new THREE.Group();
-                pivot.position.set(Math.cos(ang) * 0.12, -0.55, Math.sin(ang) * 0.12);
+                pivot.position.set(Math.cos(ang) * 0.13, -0.56, Math.sin(ang) * 0.13);
                 pivot.rotation.y = -ang + Math.PI * 0.5;
-                pivot.rotation.x = 0.18 + (i % 2) * 0.08;
+                pivot.rotation.x = 0.2 + (i % 2) * 0.08;
                 pivot.add(new THREE.Mesh(lGeo, leafMat));
                 bouquetGroup.add(pivot);
-                leaves.push({ pivot, baseRotX: pivot.rotation.x, phase: i * 0.7 });
+                leaves.push({ pivot, baseRotX: pivot.rotation.x, phase: i * 0.65 });
             }
 
-            // Baby's breath pearl sprigs
-            const babyMat = new THREE.MeshStandardMaterial({ color: '#ffffff', emissive: '#ffd9ec', emissiveIntensity: 0.32, roughness: 0.32 });
-            const babyBeadGeo = new THREE.SphereGeometry(0.032, 7, 7);
-            const twigMat = new THREE.MeshStandardMaterial({ color: '#2b7d4c', roughness: 0.6 });
-            for (let i = 0; i < 12; i++) {
-                const ang = (i / 12) * Math.PI * 2 + 0.3;
-                const r = 0.45 + Math.random() * 0.52;
-                const topY = 0.88 + Math.random() * 0.68;
+            // 16 Delicate Baby's Breath Sprigs
+            const babyMat = new THREE.MeshStandardMaterial({ color: '#ffffff', emissive: '#ffdfee', emissiveIntensity: 0.36, roughness: 0.3 });
+            const babyBeadGeo = new THREE.SphereGeometry(0.03, 7, 7);
+            const twigMat = new THREE.MeshStandardMaterial({ color: '#2b7f4d', roughness: 0.55 });
+            for (let i = 0; i < 16; i++) {
+                const ang = (i / 16) * Math.PI * 2 + 0.22;
+                const r = 0.48 + Math.random() * 0.56;
+                const topY = 0.86 + Math.random() * 0.72;
                 const tip = new THREE.Vector3(Math.cos(ang) * r, topY, Math.sin(ang) * r);
-                const start = new THREE.Vector3(Math.cos(ang) * 0.08, -0.52, Math.sin(ang) * 0.08);
+                const start = new THREE.Vector3(Math.cos(ang) * 0.08, -0.54, Math.sin(ang) * 0.08);
                 const ctrl = new THREE.Vector3(tip.x * 0.55, (start.y + topY) * 0.55, tip.z * 0.55);
-                bouquetGroup.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([start, ctrl, tip]), 10, 0.008, 5, false), twigMat));
+                bouquetGroup.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([start, ctrl, tip]), 10, 0.007, 5, false), twigMat));
                 for (let b = 0; b < 5; b++) {
                     const bead = new THREE.Mesh(babyBeadGeo, babyMat);
                     bead.position.set(tip.x + (Math.random() - 0.5) * 0.18, tip.y + (Math.random() - 0.5) * 0.16, tip.z + (Math.random() - 0.5) * 0.18);
@@ -1472,38 +1767,121 @@
                 }
             }
 
-            // Layered pleated florist wrapping paper & satin ribbon bow
-            function createWrapperConeGeo(yBottom, yTop, rBottom, rTop, pleats, frontDip) {
-                const segR = 48;
-                const segH = 14;
+            // =========================
+            // HAND-WRAPPED LAYERED FLORIST PAPER SHEETS (7 OVERLAPPING SHEETS + SILK BOW)
+            // =========================
+            const paperTex = createFloristPaperTexture();
+            const paperSheetMat = new THREE.MeshPhysicalMaterial({
+                map: paperTex,
+                roughness: 0.54,
+                metalness: 0.06,
+                sheen: 0.35,
+                sheenColor: new THREE.Color('#ffe8f2'),
+                side: THREE.DoubleSide
+            });
+
+            const tissueMat = new THREE.MeshStandardMaterial({
+                color: '#ffdbe9',
+                roughness: 0.48,
+                transparent: true,
+                opacity: 0.76,
+                side: THREE.DoubleSide
+            });
+
+            // Build one gracefully folded florist wrapping sheet spanning an arc around the bouquet
+            function createPaperSheetGeo(arcSpan, yBottom, yTop, rBottom, rTop, radialOffset) {
+                const segU = 18;
+                const segV = 16;
                 const positions = [];
-                const colors = [];
+                const uvs = [];
                 const indices = [];
 
-                const cBot = new THREE.Color('#decdd6');
-                const cTop = new THREE.Color('#fff6fa');
-                const cGold = new THREE.Color('#ffe5be');
-                const tmp = new THREE.Color();
+                for (let iv = 0; iv <= segV; iv++) {
+                    const v = iv / segV; // 0 = waist, 1 = top rim
+                    for (let iu = 0; iu <= segU; iu++) {
+                        const u = iu / segU; // 0..1 across sheet width
+                        const s = u * 2 - 1; // -1..1
+                        const theta = s * (arcSpan * 0.5);
+                        // Classic folded diamond-top florist sheet contour (peaks in middle, softly dips at corners)
+                        const archTop = Math.cos(s * Math.PI * 0.42) * 0.24 * v;
+                        const y = yBottom + (yTop - yBottom) * v + archTop;
+                        // Gentle vertical paper fold crease down the sheet
+                        const fold = Math.sin(s * Math.PI * 2.0) * 0.032 * v + (1 - s * s) * 0.06 * v;
+                        const r = rBottom + (rTop - rBottom) * Math.pow(v, 0.86) + radialOffset + fold;
 
-                for (let ih = 0; ih <= segH; ih++) {
-                    const v = ih / segH;
-                    for (let ir = 0; ir <= segR; ir++) {
-                        const u = ir / segR;
-                        const theta = u * Math.PI * 2;
-                        const backBoost = frontDip * (0.5 - 0.5 * Math.sin(theta)) * v;
-                        const y = yBottom + (yTop - yBottom) * v + backBoost;
-                        const baseR = rBottom + (rTop - rBottom) * Math.pow(v, 0.88);
-                        const pleatWave = Math.sin(theta * pleats) * 0.045 * (0.3 + 0.7 * v);
-                        const r = baseR + pleatWave;
-
-                        positions.push(Math.cos(theta) * r, y, Math.sin(theta) * r);
-                        tmp.lerpColors(cBot, cTop, v);
-                        // Delicate warm rose-gold trim along the very top edge of the wrapping paper
-                        if (v > 0.93 && frontDip > 0) tmp.lerp(cGold, 0.55);
-                        colors.push(tmp.r, tmp.g, tmp.b);
+                        positions.push(Math.sin(theta) * r, y, Math.cos(theta) * r);
+                        uvs.push(u, v);
                     }
                 }
 
+                for (let iv = 0; iv < segV; iv++) {
+                    for (let iu = 0; iu < segU; iu++) {
+                        const a = iv * (segU + 1) + iu;
+                        const b = a + 1;
+                        const c = a + (segU + 1);
+                        const d = c + 1;
+                        indices.push(a, b, c, b, d, c);
+                    }
+                }
+
+                const geo = new THREE.BufferGeometry();
+                geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+                geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
+                geo.setIndex(indices);
+                geo.computeVertexNormals();
+                return geo;
+            }
+
+            // 7 Overlapping Hand-Folded Parchment Sheets (tall regal fan behind, low elegant frame in front)
+            const sheetSpecs = [
+                { rotY: Math.PI,          arc: 1.55, yTop: 1.32, rTop: 1.22, off: 0.06 }, // Center back hero sheet
+                { rotY: Math.PI - 0.68,   arc: 1.35, yTop: 1.18, rTop: 1.16, off: 0.04 }, // Back-left
+                { rotY: Math.PI + 0.68,   arc: 1.35, yTop: 1.18, rTop: 1.16, off: 0.04 }, // Back-right
+                { rotY: Math.PI * 0.52,   arc: 1.25, yTop: 0.88, rTop: 1.10, off: 0.02 }, // Right side
+                { rotY: -Math.PI * 0.52,  arc: 1.25, yTop: 0.88, rTop: 1.10, off: 0.02 }, // Left side
+                { rotY: 0.42,             arc: 1.18, yTop: 0.48, rTop: 0.98, off: 0.00 }, // Front-right fold
+                { rotY: -0.42,            arc: 1.18, yTop: 0.48, rTop: 0.98, off: 0.00 }  // Front-left fold
+            ];
+            sheetSpecs.forEach((s) => {
+                const m = new THREE.Mesh(
+                    createPaperSheetGeo(s.arc, -0.66, s.yTop, 0.22, s.rTop, s.off),
+                    paperSheetMat
+                );
+                m.rotation.y = s.rotY;
+                bouquetGroup.add(m);
+            });
+
+            // Soft blush translucent inner tissue ruffles peeking around the tulips
+            for (let i = 0; i < 6; i++) {
+                const ang = (i / 6) * Math.PI * 2 + 0.3;
+                const isBack = Math.cos(ang) < 0;
+                const tm = new THREE.Mesh(
+                    createPaperSheetGeo(1.15, -0.62, isBack ? 1.12 : 0.62, 0.2, isBack ? 1.05 : 0.9, -0.02),
+                    tissueMat
+                );
+                tm.rotation.y = ang;
+                bouquetGroup.add(tm);
+            }
+
+            // Flared Pleated Lower Skirt (below ribbon waist)
+            function createLowerSkirtGeo() {
+                const segR = 48;
+                const segH = 12;
+                const positions = [];
+                const uvs = [];
+                const indices = [];
+                for (let ih = 0; ih <= segH; ih++) {
+                    const v = ih / segH;
+                    const y = -1.68 + v * 1.04;
+                    const baseR = 0.64 + (0.22 - 0.64) * Math.pow(v, 0.9);
+                    for (let ir = 0; ir <= segR; ir++) {
+                        const u = ir / segR;
+                        const theta = u * Math.PI * 2;
+                        const r = baseR + Math.sin(theta * 9) * 0.042 * (1 - v * 0.65);
+                        positions.push(Math.cos(theta) * r, y, Math.sin(theta) * r);
+                        uvs.push(u, 1 - v);
+                    }
+                }
                 for (let ih = 0; ih < segH; ih++) {
                     for (let ir = 0; ir < segR; ir++) {
                         const a = ih * (segR + 1) + ir;
@@ -1513,32 +1891,25 @@
                         indices.push(a, c, b, b, c, d);
                     }
                 }
-
                 const geo = new THREE.BufferGeometry();
                 geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-                geo.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+                geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
                 geo.setIndex(indices);
                 geo.computeVertexNormals();
                 return geo;
             }
+            bouquetGroup.add(new THREE.Mesh(createLowerSkirtGeo(), paperSheetMat));
 
-            const paperOuterMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.58, metalness: 0.05, side: THREE.DoubleSide });
-            const paperInnerMat = new THREE.MeshStandardMaterial({ color: '#ffdeec', roughness: 0.5, metalness: 0.02, transparent: true, opacity: 0.84, side: THREE.DoubleSide });
-
-            bouquetGroup.add(new THREE.Mesh(createWrapperConeGeo(-0.66, 0.42, 0.23, 1.06, 7, 0.72), paperOuterMat));
-            const innerTissue = new THREE.Mesh(createWrapperConeGeo(-0.62, 0.56, 0.21, 0.96, 9, 0.66), paperInnerMat);
-            innerTissue.rotation.y = 0.25;
-            bouquetGroup.add(innerTissue);
-            bouquetGroup.add(new THREE.Mesh(createWrapperConeGeo(-1.68, -0.64, 0.62, 0.23, 8, 0.0), paperOuterMat));
-
-            // Silky 3D satin ribbon & bow
+            // Flat Silky Satin Ribbon Waistband + Sculpted Flat-Strip Bow & V-Notch Tails
             const ribbonMat = new THREE.MeshPhysicalMaterial({
-                color: '#ff6ba9',
-                emissive: '#3d071f',
+                color: '#ff66a6',
+                emissive: '#420720',
                 emissiveIntensity: 0.35,
-                roughness: 0.24,
+                roughness: 0.22,
                 metalness: 0.14,
-                clearcoat: 0.25,
+                sheen: 0.85,
+                sheenColor: new THREE.Color('#ffd6ea'),
+                clearcoat: 0.32,
                 side: THREE.DoubleSide
             });
 
@@ -1546,44 +1917,42 @@
             ribbonGroup.position.set(0, -0.64, 0);
             bouquetGroup.add(ribbonGroup);
 
-            const waistBand = new THREE.Mesh(new THREE.TorusGeometry(0.245, 0.042, 12, 36), ribbonMat);
-            waistBand.rotation.x = Math.PI / 2;
-            ribbonGroup.add(waistBand);
+            // Wide satin waist wrap band
+            const bandGeo = new THREE.CylinderGeometry(0.262, 0.268, 0.13, 36, 1, true);
+            ribbonGroup.add(new THREE.Mesh(bandGeo, ribbonMat));
 
-            const knot = new THREE.Mesh(new THREE.SphereGeometry(0.068, 12, 10), ribbonMat);
-            knot.position.set(0, 0, 0.26);
-            knot.scale.set(1.15, 0.95, 0.8);
+            // Soft satin center knot
+            const knot = new THREE.Mesh(new THREE.SphereGeometry(0.072, 14, 12), ribbonMat);
+            knot.position.set(0, 0, 0.28);
+            knot.scale.set(1.15, 0.95, 0.72);
             ribbonGroup.add(knot);
 
+            // Wide flat silk bow loops & flowing V-notched tails
             for (const side of [-1, 1]) {
                 const loopCurve = new THREE.CatmullRomCurve3([
-                    new THREE.Vector3(0, 0, 0.26),
-                    new THREE.Vector3(side * 0.26, 0.16, 0.34),
-                    new THREE.Vector3(side * 0.42, 0.02, 0.26),
-                    new THREE.Vector3(side * 0.24, -0.14, 0.30),
-                    new THREE.Vector3(0, 0, 0.26)
+                    new THREE.Vector3(0, 0.01, 0.28),
+                    new THREE.Vector3(side * 0.24, 0.18, 0.37),
+                    new THREE.Vector3(side * 0.44, 0.04, 0.28),
+                    new THREE.Vector3(side * 0.25, -0.14, 0.32),
+                    new THREE.Vector3(0, -0.01, 0.28)
                 ]);
-                const loopMesh = new THREE.Mesh(new THREE.TubeGeometry(loopCurve, 26, 0.042, 10, true), ribbonMat);
-                loopMesh.scale.set(1, 1, 0.65);
-                ribbonGroup.add(loopMesh);
+                ribbonGroup.add(new THREE.Mesh(createFlatRibbonGeo(loopCurve, 32, 0.14, false), ribbonMat));
 
                 const tailCurve = new THREE.CatmullRomCurve3([
-                    new THREE.Vector3(side * 0.03, -0.02, 0.28),
-                    new THREE.Vector3(side * 0.15, -0.30, 0.46),
-                    new THREE.Vector3(side * 0.24, -0.60, 0.60),
-                    new THREE.Vector3(side * 0.20, -0.88, 0.70)
+                    new THREE.Vector3(side * 0.03, -0.02, 0.29),
+                    new THREE.Vector3(side * 0.16, -0.32, 0.48),
+                    new THREE.Vector3(side * 0.26, -0.62, 0.62),
+                    new THREE.Vector3(side * 0.21, -0.92, 0.72)
                 ]);
-                const tailMesh = new THREE.Mesh(new THREE.TubeGeometry(tailCurve, 18, 0.028, 8, false), ribbonMat);
-                tailMesh.scale.set(1.3, 1, 0.35);
-                ribbonGroup.add(tailMesh);
+                ribbonGroup.add(new THREE.Mesh(createFlatRibbonGeo(tailCurve, 24, 0.115, true), ribbonMat));
             }
 
-            // Warm twinkling fairy lights nestled softly inside the bouquet by default
-            const fairyTex = createGlowTexture('rgba(255, 245, 200, 1)', 'rgba(255, 200, 120, 0.32)');
+            // Warm twinkling fairy lights nestled softly inside the bouquet
+            const fairyTex = createGlowTexture('rgba(255, 248, 210, 1)', 'rgba(255, 205, 130, 0.34)');
             const fairyLights = [];
-            for (let i = 0; i < 16; i++) {
-                const ang = (i / 16) * Math.PI * 2 + Math.random() * 0.4;
-                const rad = 0.34 + Math.random() * 0.62;
+            for (let i = 0; i < 18; i++) {
+                const ang = (i / 18) * Math.PI * 2 + Math.random() * 0.4;
+                const rad = 0.34 + Math.random() * 0.64;
                 const sp = new THREE.Sprite(new THREE.SpriteMaterial({
                     map: fairyTex,
                     transparent: true,
@@ -1591,13 +1960,13 @@
                     depthWrite: false,
                     blending: THREE.AdditiveBlending
                 }));
-                sp.position.set(Math.cos(ang) * rad, 0.25 + Math.random() * 1.25, Math.sin(ang) * rad);
-                sp.scale.setScalar(0.2 + Math.random() * 0.12);
+                sp.position.set(Math.cos(ang) * rad, 0.28 + Math.random() * 1.28, Math.sin(ang) * rad);
+                sp.scale.setScalar(0.19 + Math.random() * 0.11);
                 bouquetGroup.add(sp);
                 fairyLights.push({ sprite: sp, phase: Math.random() * Math.PI * 2, speed: 2.0 + Math.random() * 2.2 });
             }
 
-            // Gentle Christmas snow & drifting petals + 3D bursts
+            // Gentle snow, drifting petals & interactive 3D heart bursts
             function makeSymbolTexture(symbol, color, glowColor) {
                 const c = document.createElement('canvas');
                 c.width = 96;
@@ -1622,8 +1991,8 @@
             const snowDotTex = createGlowTexture('rgba(255, 255, 255, 0.95)', 'rgba(220, 238, 255, 0.3)');
 
             const ambientParticles = [];
-            for (let i = 0; i < 42; i++) {
-                const isSnow = i < 24;
+            for (let i = 0; i < 44; i++) {
+                const isSnow = i < 26;
                 const sp = new THREE.Sprite(new THREE.SpriteMaterial({
                     map: isSnow ? snowDotTex : (i % 3 === 0 ? sparkleGoldTex : petalFloatTex),
                     transparent: true,
@@ -1679,7 +2048,7 @@
             let started = false;
             let introAnim = 0;
             let rotY = 0;
-            let rotX = 0.16;
+            let rotX = 0.18;
             let velY = 0;
             let velX = 0;
             let windForce = 0;
@@ -1688,9 +2057,9 @@
 
             function getBaseCamDist() {
                 const aspect = window.innerWidth / window.innerHeight;
-                if (aspect < 0.65) return 7.45;
-                if (aspect < 0.9) return 6.5;
-                return 5.65;
+                if (aspect < 0.65) return 7.6;
+                if (aspect < 0.9) return 6.6;
+                return 5.8;
             }
             let camDist = getBaseCamDist();
             let targetCamDist = camDist;
@@ -1728,14 +2097,12 @@
                     }
                 }
 
-                // Tapping anywhere still rewards with sparkles & a gentle breeze
                 vibrate(8);
                 spawnTapRing(clientX, clientY);
                 spawn3DBurst(new THREE.Vector3(pointerNDC.x * 1.6, pointerNDC.y * 1.9 + 0.3, 0.5), 12, 0.9);
                 windForce += (Math.random() - 0.5) * 0.22;
             }
 
-            // Gentle drag to turn + simple tap + optional pinch
             let dragging = false;
             let moved = false;
             let pinching = false;
@@ -1763,7 +2130,7 @@
                 if (Math.hypot(x - startX, y - startY) > 7) moved = true;
                 if (moved) {
                     rotY += dx * 0.0095;
-                    rotX = Math.max(-0.35, Math.min(0.82, rotX + dy * 0.0065));
+                    rotX = Math.max(-0.35, Math.min(0.84, rotX + dy * 0.0065));
                     velY = dx * 0.008;
                     velX = dy * 0.004;
                     windForce = Math.max(-0.3, Math.min(0.3, windForce + dx * 0.0025));
@@ -1829,7 +2196,6 @@
                 targetCamDist = Math.max(3.2, Math.min(base * 1.32, targetCamDist + e.deltaY * 0.004));
             }, { passive: false });
 
-            // Open Gift Button
             openBtn.addEventListener('click', () => {
                 started = true;
                 vibrate(18);
@@ -1841,12 +2207,12 @@
                 }, 850);
 
                 setTimeout(() => {
-                    spawn3DBurst(new THREE.Vector3(0, 1.25, 0.25), 24, 1.15);
+                    spawn3DBurst(new THREE.Vector3(0, 1.3, 0.25), 26, 1.15);
                     tulips.forEach((t, i) => {
                         setTimeout(() => {
-                            t.targetOpen = 0.44;
+                            t.targetOpen = 0.45;
                             t.bounceVel = 0.12;
-                        }, i * 70);
+                        }, i * 65);
                     });
                 }, 420);
 
@@ -1859,7 +2225,6 @@
                 }
             });
 
-            // Simple Music Toggle
             musicBtn.addEventListener('click', () => {
                 vibrate(10);
                 if (!player || !playerReady) return;
@@ -1874,28 +2239,26 @@
                 }
             });
 
-            // Simple Bloom Button
             btnBloom.addEventListener('click', () => {
                 vibrate(14);
                 hideTipSoon();
                 isFullBloom = !isFullBloom;
                 btnBloom.classList.toggle('active', isFullBloom);
                 bloomLabel.textContent = isFullBloom ? 'Bloomed' : 'Bloom';
-                const goal = isFullBloom ? 1.0 : 0.42;
+                const goal = isFullBloom ? 1.0 : 0.44;
                 tulips.forEach((t, i) => {
                     setTimeout(() => {
                         t.targetOpen = goal;
                         t.bounceVel = 0.16;
                         if (isFullBloom) t.glow = 0.85;
-                    }, i * 45);
+                    }, i * 42);
                 });
-                spawn3DBurst(new THREE.Vector3(0, 1.28, 0.25), isFullBloom ? 28 : 14, 1.25);
+                spawn3DBurst(new THREE.Vector3(0, 1.3, 0.25), isFullBloom ? 30 : 14, 1.25);
                 if (isFullBloom) {
                     spawnWhisper(window.innerWidth / 2, window.innerHeight * 0.28, 'blooming for you ♡');
                 }
             });
 
-            // Resize
             window.addEventListener('resize', () => {
                 camera.aspect = window.innerWidth / window.innerHeight;
                 camera.updateProjectionMatrix();
@@ -1922,19 +2285,19 @@
 
                 if (!dragging) {
                     rotY += velY;
-                    rotX = Math.max(-0.35, Math.min(0.82, rotX + velX));
+                    rotX = Math.max(-0.35, Math.min(0.84, rotX + velX));
                     velY *= 0.94;
                     velX *= 0.92;
                     const idle = Math.min(1, Math.max(0, (now - lastInteractTime - 800) / 1600));
-                    rotY += 0.004 * (0.35 + 0.65 * idle);
-                    rotX += (0.16 - rotX) * 0.012 * idle;
+                    rotY += 0.0038 * (0.35 + 0.65 * idle);
+                    rotX += (0.18 - rotX) * 0.012 * idle;
                 }
                 windForce *= 0.94;
 
                 camDist += (targetCamDist - camDist) * 0.12;
                 const activeDist = camDist + (1 - introEase) * 2.5;
                 const effY = rotY + (1 - introEase) * 0.8;
-                const lookY = window.innerWidth < 768 ? -0.02 : 0.08;
+                const lookY = window.innerWidth < 768 ? 0.0 : 0.1;
 
                 camera.position.set(
                     Math.sin(effY) * Math.cos(rotX) * activeDist,
@@ -1946,7 +2309,7 @@
                 bouquetGroup.position.y = -0.5 * (1 - introEase) + Math.sin(time * 1.2) * 0.032;
                 bouquetGroup.scale.setScalar(0.82 + 0.18 * introEase);
 
-                warmGlow.intensity = 1.25 + 0.25 * Math.sin(time * 2.0);
+                warmGlow.intensity = 1.35 + 0.25 * Math.sin(time * 2.0);
 
                 for (let i = 0; i < tulips.length; i++) {
                     const t = tulips[i];
@@ -1964,8 +2327,8 @@
                     t.material.emissiveIntensity = t.glow * 0.35;
 
                     const breath = Math.sin(time * 1.7 + t.phase) * 0.02;
-                    const innerPitch = -0.06 + (t.openAmount + breath) * 0.42;
-                    const outerPitch = 0.04 + (t.openAmount + breath) * 0.62;
+                    const innerPitch = -0.05 + (t.openAmount + breath) * 0.42;
+                    const outerPitch = 0.06 + (t.openAmount + breath) * 0.62;
                     for (let p = 0; p < 3; p++) {
                         t.innerPivots[p].rotation.x = innerPitch;
                         t.outerPivots[p].rotation.x = outerPitch;
